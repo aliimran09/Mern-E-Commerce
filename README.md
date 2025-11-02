@@ -1,1 +1,1 @@
-# Mern-E-Commerce
+# Mern E-commerce Store
